@@ -1,0 +1,17 @@
+# NeoMarketing
+
+> Ideas and patterns for agentic marketing systems that work with other systems through MCP interfaces, by Rob Tyrie, Ironstone Advisory. The first pattern is an accountable marketing loop for AI chatbot ads. Concept and the outline of a specification only; no running code yet. The worked example uses Orchard Desk, a fictional insurance brokerage, with synthetic records.
+
+Code is MIT licensed; documentation is CC BY 4.0.
+
+## Start here
+- [README](https://raw.githubusercontent.com/Ironstone-Advisory/neomarketing/main/README.md): what it is, the current evidence boundary, the loop, what would settle the argument
+- [Orchard Desk use case](https://raw.githubusercontent.com/Ironstone-Advisory/neomarketing/main/docs/use-case/orchard-desk.md): the fictional problem
+- [Production gap](https://raw.githubusercontent.com/Ironstone-Advisory/neomarketing/main/docs/production-gap/README.md): what is easy, what is hard, and what running it for real would take
+- [Decision records](https://github.com/Ironstone-Advisory/neomarketing/tree/main/docs/decisions): why the repository is shaped as it is
+- [Compass gate records](https://github.com/Ironstone-Advisory/neomarketing/tree/main/docs/compass): dated reviews before anything is added
+- [Provenance](https://raw.githubusercontent.com/Ironstone-Advisory/neomarketing/main/PROVENANCE.md): who made what, and where AI helped
+
+## Related
+- [NeoCRM](https://github.com/Ironstone-Advisory/neocrm): the sibling relationship-management experiment that NeoMarketing is designed to hand qualified inquiries to; NeoCRM proposes its side as a definition not yet started, this side is planned as RFC-0002, and neither is built
+- [Ironstone Advisory](https://ironstoneadvisory.com)
