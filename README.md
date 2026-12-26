@@ -36,7 +36,7 @@ MCP is the intended interface between NeoMarketing's agents and the systems arou
 
 ## What would settle the argument
 
-Set the thresholds with the accountable team before looking at results. The baseline is the brokerage's current process, measured first. Four measures:
+These measures come from Rob's [concept page](https://neomarketing.rob355186.chatgpt.site). Set the thresholds with the accountable team before looking at results. The baseline is the brokerage's current process, measured first. Four measures:
 
 | Measure | Definition | What it tests |
 |---|---|---|
@@ -65,7 +65,9 @@ Rob's estimate, not yet tested: a demo of this takes a weekend; running it for o
 
 ## Publication rule
 
-The repository is public, so every file in it is publication. Nothing is added until the Bullshit Compass has run on it at least once. Gate records live in [`docs/compass/`](docs/compass/). How the work was made, and where AI helped, is in [PROVENANCE.md](PROVENANCE.md).
+The repository is public, so every file in it is publication. Nothing is added until the Bullshit Compass has run on it at least once. Gate records live in [`docs/compass/`](docs/compass/). How the work was made, where AI helped, and the author's disclosure are in [PROVENANCE.md](PROVENANCE.md).
+
+Disclosure: Rob Tyrie works on an ad platform. NeoMarketing is his own work and is not tied to any one ad platform.
 
 ## Licence and citation
 
