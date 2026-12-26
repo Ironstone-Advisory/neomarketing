@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use or build on NeoMarketing, please cite it as below."
+type: software
+title: "NeoMarketing: ideas and patterns for accountable agentic marketing"
+abstract: >-
+  NeoMarketing is a concept and the outline of a specification, not running software.
+  It collects ideas and patterns for agentic marketing systems that work with
+  other systems through MCP interfaces. The first pattern is an accountable
+  marketing loop for AI chatbot ads: a human-approved mandate, bounded agents,
+  consent and source evidence with each inquiry, a licensed hand-off, and
+  recorded outcomes feeding the next plan. The worked example is fictional.
+authors:
+  - family-names: Tyrie
+    given-names: Rob
+    affiliation: Ironstone Advisory
+    website: "https://ironstoneadvisory.com"
+repository-code: "https://github.com/Ironstone-Advisory/neomarketing"
+url: "https://ironstoneadvisory.com"
+license:
+  - MIT
+  - CC-BY-4.0
+version: "0.1.0"
+keywords:
+  - agentic marketing
+  - AI chatbot advertising
+  - Model Context Protocol
+  - consent evidence
+  - lead hand-off
+  - insurance distribution
