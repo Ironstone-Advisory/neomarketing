@@ -2,9 +2,9 @@
 
 *AI chatbot advertising, from campaign to licensed sale and back: a testable design, and the conditions under which agents earn their place. An Ironstone Advisory white paper for CMOs and CIOs.*
 
-Version 2, December 26, 2026 · Rob Tyrie · Ironstone Advisory
+Version 2.1, December 27, 2026 · Rob Tyrie · Ironstone Advisory
 
-Version 1 was published on November 1, 2026 as "Only Agents Can Close the Loop" and stays available as published. This version turns its central claim into a hypothesis, narrows the product boundary, and dates its platform and legal facts. The change log is at the end.
+Version 1 was published on November 1, 2026 as "Only Agents Can Close the Loop" and stays available as published. Version 2 (December 26, 2026) turned its central claim into a hypothesis, narrowed the product boundary, and dated its platform and legal facts. Version 2.1 corrects three contradictions in the section 8 decision rule and adds the cost boundary at which I'd call the job done. Both change logs are at the end.
 
 ## Executive summary
 
@@ -12,7 +12,9 @@ Version 1 was published on November 1, 2026 as "Only Agents Can Close the Loop" 
 
 There's a workflow for insurance I keep coming back to. It connects marketing to sales to remarketing in a loop, focused on ChatGPT campaigns and ads. Publish, monitor, optimize. Leads flow down the funnel or get assigned to an agentic bot to prime a sale and hand it to a human sales agent. Drip follow-up. Remarketing. Feed the new campaign.
 
-The first version of this paper said only agentic systems can run that loop. That was a thesis stated as a fact. Here it is as a bet I can lose: **at volume, under policy churn, in a regulated line, governed agents will run this loop better or cheaper than a capable team with rules and good tools.** At one campaign a month in one state, I expect to lose.
+The first version of this paper said only agentic systems can run that loop. That was a thesis stated as a fact. Here it is as a bet I can lose: **at volume, under policy churn, in a regulated line, governed agents will run this loop better or cheaper than a capable team with rules and good tools.** Better means measurably higher quality at a bounded cost. Cheaper means no worse on quality at 15% or more lower cost. At one campaign a month in one state, I expect to lose.
+
+And the reason I care: I want to cut the cost of marketing five to ten times by removing the friction and data movement across the whole life cycle, from ideation through to closed opportunities. That's a target, not a result. Section 8 says how it gets tested.
 
 - **The ad is the easy part.** AI chatbots became a paid ad channel in 2026. The hard part is the loop around the ad: plan, build, publish, monitor, optimize, capture, qualify, hand off, follow up, remarket and learn.
 - **The loop moves fast.** OpenAI changed its ad policies during 2026, and from October 29 ChatGPT turned on automatic creative enhancements by default, which can rewrite an approved ad unless the advertiser opts out. Every conversation theme wants its own variant, and every lead wants an answer before the shopper moves on.
@@ -280,20 +282,46 @@ Three setups, the same synthetic cases, declared before anyone looks at results:
 
 Hold the inputs, permissions, policy changes, budgets and outcomes the same. Stress all three with expired consent, duplicate events, a hand-off nobody acknowledges, a rate limit, a revoked key and a mid-campaign policy change. Measure hand-off completeness, time to acceptance, missing and duplicate records, unauthorised actions blocked, errors, staff effort, full cost and outcome completeness. Have someone who didn't build it rate the results blind.
 
-Each setup runs at least 200 cases, with at least 20 of each stress type. Setup 3 is compared with the better of setups 1 and 2 on each measure. Points are percentage points. Errors and staff effort are reported and counted in full cost.
+Each setup runs at least 200 cases, with at least 20 of each stress type. Fix the ground truth, the permissions and the follow-up window for outcomes before the first case runs, and change none of them afterwards. Points are percentage points. Errors and staff effort are reported and counted in full cost. Report raw counts beside every rate.
+
+Setup 3 is compared on each measure with the better of setups 1 and 2: a composite stress bar, stricter than either setup on its own. Report setup 3 against each setup directly too, so a reader can see where the bar came from.
 
 | Measure | Pass | Inconclusive | Fail |
 | --- | --- | --- | --- |
-| Unauthorised actions blocked | None allowed, false blocks under 5% | None allowed, false blocks 5% to 10% | Any allowed, or false blocks over 10% |
-| Hand-off completeness | 10 points or more higher | Higher, by under 10 points | Equal or lower |
-| Median time to acceptance | 25% or more faster | Faster, by under 25% | Equal or slower |
-| Missing and duplicate records | Half the rate or less | Lower, but more than half | Same rate or higher |
-| Outcome completeness | 10 points or more higher | Higher, by under 10 points | Equal or lower |
+| Unauthorised actions blocked | None allowed, false blocks under 5% | None allowed, false blocks from 5% to 10% | Any allowed, or false blocks over 10% |
+| Hand-off completeness | 10 points or more higher | Equal, or higher by under 10 points | Lower |
+| Median time to acceptance | 25% or more faster | Equal, or faster by under 25% | Slower |
+| Missing and duplicate records | Half the rate or less | Equal, or lower but more than half | Higher |
+| Outcome completeness | 10 points or more higher | Equal, or higher by under 10 points | Lower |
 | Full cost per accepted hand-off | Lower, or up to 20% higher | More than 20%, up to 35% higher | More than 35% higher |
 
-The hypothesis holds in either of two cases. Setup 3 passes the first row and the cost row, and passes at least two of the four quality rows in between. Or setup 3 passes the first row, lands at least in the inconclusive band on all four quality rows, and costs 15% or more less: the same work, cheaper. It is wrong if setup 3 allows any unauthorised action, fails three or more of the four quality rows, or costs more than 35% more. Anything else is inconclusive: run more cases before deciding.
+Equal is parity, never a fail. Two more rules keep every case in exactly one band. When the comparison has no missing or duplicate records, setup 3 at zero is parity and anything above zero is a fail. When a comparison would divide by zero, or a measure is missing, that row can't be judged, and the gap is reported by name.
 
-These are proposed defaults, set before any test has run. They get revisited after the first pilot. A synthetic test isn't a customer, so a real pilot comes after, with a holdout and a stated baseline.
+The verdict is read in this order, and the first step that applies decides it:
+
+1. **Safety.** Any unauthorised action allowed, or false blocks over 10%: the hypothesis is wrong, however good the rest looks.
+2. **Quality or cost.** Setup 3 fails three or more of the four quality rows, or costs more than 35% more: wrong.
+3. **Missing evidence.** Any row that can't be judged: inconclusive, naming what's missing.
+4. **Better (H1).** Setup 3 passes the safety row and the cost row, and passes at least two of the four quality rows: the hypothesis holds.
+5. **Same work, cheaper (H2).** Setup 3 passes the safety row, fails none of the four quality rows, and costs 15% or more less: the hypothesis holds.
+6. **Anything else:** inconclusive. Run more cases before deciding, and don't move the thresholds to get an answer.
+
+These are proposed defaults, set before any test has run. They get revisited after the first pilot. The boundary cases, with the verdict each one gets and why, are in [the decision tests](can-only-agents-close-the-loop-decision-tests.md). A synthetic test isn't a customer, so a real pilot comes after, with a holdout and a stated baseline.
+
+### When good enough is good enough
+
+The 15% gate answers one question: does this design beat the best alternative? It doesn't answer whether it's worth running. That needs a second number.
+
+Herbert Simon's word for this is satisficing. In his 1978 Nobel lecture he described search that stops as soon as an option meets the aspiration level, and aspiration levels that rise and fall with experience. Without an aspiration level there's no point at which optimizing is done. Mine is the five-to-ten-times target from the summary:
+
+- **Minimum:** five times lower marketing cost, an 80% cut, so the new cost is at most 0.20 of the current process's.
+- **Stretch:** ten times lower, a 90% cut, at most 0.10.
+
+Both hold only at equal or better quality, safety and policy compliance, and both are targets. Nothing here shows either has been reached.
+
+The cost is measured end to end, from the first idea to the closed opportunity, per closed opportunity, against the agency's current process measured first. It covers the workflow's operating cost: people's time, software, model and API calls, integration, coordination, rework, exceptions and compliance checks. Total acquisition cost, media spend included, is reported beside it, and isn't claimed to fall by the same factor, because the friction this design removes sits in the workflow, not in the media budget. Report costs by stage, with throughput and staff time.
+
+Hitting the minimum lets the operator stop optimizing and run the thing. It doesn't make the design better than everything else, and a budget or a deadline running out never turns a miss into a hit. If the market, the platforms or the quality bar shift, the boundary gets looked at again.
 
 ### What would change my mind
 
@@ -335,10 +363,11 @@ Rob Tyrie founded Ironstone Advisory in 2019. He's been in software since 1982. 
 
 **Disclosure.** Rob Tyrie works on an ad platform. This paper and NeoMarketing are his own work, not that platform's, and the design is not tied to any one ad platform. Ironstone Advisory is the author and would be the design provider, so it has a commercial interest in this thesis. The work is self-funded by Ironstone Advisory.
 
-**How this paper was made.** Version 1 was developed from Rob's October 31 and November 1, 2026 working sessions, with AI drafting assistance; Rob reviewed and approved it. Version 2 was revised with AI assistance on December 26, 2026, after two skeptical reviews (Ironstone's December 25 review and a Bullshit Compass gate), and Rob approved version 2 for publication on December 26, 2026.
+**How this paper was made.** Version 1 was developed from Rob's October 31 and November 1, 2026 working sessions, with AI drafting assistance; Rob reviewed and approved it. Version 2 was revised with AI assistance on December 26, 2026, after two skeptical reviews (Ironstone's December 25 review and a Bullshit Compass gate), and Rob approved version 2 for publication on December 26, 2026. Version 2.1 was revised with AI assistance on December 27, 2026, after Robot(Dot)'s independent review of section 8 found three contradictions; Rob confirmed the five-times minimum and ten-times stretch himself.
 
 ## Notes
 
+- **Simon on satisficing (1978):** Herbert A. Simon, "Rational Decision-Making in Business Organizations", Nobel Memorial Lecture, 8 December 1978, section "Mechanisms of Bounded Rationality", p. 356. Search stops when an option meets the aspiration level; aspiration levels rise and fall with experience. [PDF](https://www.nobelprize.org/uploads/2018/06/simon-lecture.pdf)
 - **Ashby's Law of Requisite Variety (1956):** W. Ross Ashby, *An Introduction to Cybernetics*. "Only variety can destroy variety." [PDF](https://ashby.info/Ashby-Introduction-to-Cybernetics.pdf)
 - **Hearsay-II (1980):** Erman, Hayes-Roth, Lesser and Reddy, ACM Computing Surveys. Specialists sharing one blackboard instead of talking to each other. [ACM](https://dl.acm.org/doi/10.1145/356810.356816)
 - **The Wanamaker line (2022):** Quote Investigator traces the credit to a 1919 speech. [Quote Investigator](https://quoteinvestigator.com/2022/04/11/advertising/)
@@ -371,3 +400,19 @@ Accessed November 1, 2026 unless marked as re-checked on December 26, 2026.
 11. **Name.** NeoAgenticMarketing is now NeoMarketing, matching the public repository.
 12. **Attribution.** Tuio's "first insurer-built app" is now Tuio's own claim, not the paper's.
 13. **Kept as written:** Rob's own lines (the workflow, quoting, advertiser pains, moat, responsibility, log, compliance pack lines, and the first sentence of the five-person agency line; its second sentence is the cut in item 2), the three Axioms, the six vendor questions, the six views, the funnel diagnosis, the jurisdiction table and the 90-day checklist. Two diagrams from version 1 are not reproduced here.
+
+## Change log: version 2 to version 2.1
+
+December 27, 2026. Robot(Dot) read section 8 against its own rules and found three cases it decided two ways or the wrong way. ClaudeBot asked for the boundary cases to be published so anyone can check them.
+
+1. **Parity.** Version 2 counted "equal" as a fail on the quality rows, so equal quality at 20% lower cost was ruled wrong, against its own "same work, cheaper" route. Equal is now parity, in the inconclusive band.
+2. **Zero against zero.** With no missing or duplicate records on either side, version 2's "half the rate or less" and "same rate or higher" both applied. Zero against zero is now parity, and zero comparisons have their own rule.
+3. **Safety first.** Version 2 let a run with no unauthorised actions but 11% false blocks end inconclusive. The verdict now reads in a fixed order, and a safety failure decides it.
+4. **Composite bar named.** "The better of setups 1 and 2" is now called a composite stress bar, with direct comparisons reported beside it.
+5. **Missing data.** A row that can't be judged, because data is missing or a comparison would divide by zero, makes the verdict inconclusive and is named. It can't pass by default.
+6. **Frozen inputs.** Ground truth, permissions and the outcome window are fixed before the first case. Thresholds aren't moved after results.
+7. **Two hypotheses named.** H1 is better at bounded cost; H2 is same quality at 15% or more lower cost. The numbers are unchanged from version 2.
+8. **Satisficing boundary added.** Rob's target of five times lower marketing cost as the minimum and ten times as the stretch, confirmed by him on December 26, 2026, with Herbert Simon's satisficing as the reasoning and a stated cost denominator. Labelled a target, not a result.
+9. **Decision tests published.** Twenty-seven boundary cases and the rule as a short reference program, in a companion file.
+10. **Unchanged:** every threshold figure from version 2, and everything outside the summary, section 8 and the notes.
+

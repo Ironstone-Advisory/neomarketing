@@ -25,9 +25,9 @@ Predeclared before any result is seen, on matched synthetic cases first:
 - **Held constant:** inputs, permissions, policy changes, data freshness, budget and time limits.
 - **Measured:** the four measures in the [README](../../README.md#what-would-settle-the-argument): lead acceptance rate, time to hand-off, unauthorised actions blocked, and outcome completeness. Also missing or duplicate records, worker effort and full cost.
 - **Stress cases:** expired consent, duplicate events, unknown acknowledgement, rate limits, a revoked key, a rejected hand-off, a policy change mid-run, verification unavailable.
-- **Stop rule:** if the conventional process equals or beats the governed loop on acceptance and outcome completeness at equal or lower cost, the thesis fails and the design is reconsidered.
+- **Stop rule:** the decision order in section 8 of the [white paper](../../docs/papers/can-only-agents-close-the-loop.md#the-test): a safety failure decides first, then three or more quality failures or cost more than 35% higher; the loop holds only if it is better at bounded cost or no worse at 15% or more lower cost. Boundary cases are in the [decision tests](../../docs/papers/can-only-agents-close-the-loop-decision-tests.md).
 
-Thresholds are set with the accountable team before results are seen. Synthetic results are design evidence only, never buyer validation.
+The paper's thresholds are proposed defaults. The accountable team confirms or changes them before results are seen. Synthetic results are design evidence only, never buyer validation.
 
 ## Open hypotheses
 | ID | Hypothesis | What would settle it |
