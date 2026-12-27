@@ -36,7 +36,7 @@ MCP is the intended interface between NeoMarketing's agents and the systems arou
 
 ## What would settle the argument
 
-These measures come from Rob's [concept page](https://neomarketing.rob355186.chatgpt.site). Set the thresholds with the accountable team before looking at results. The baseline is the brokerage's current process, measured first. Four measures:
+These measures come from Rob's [concept page](https://neomarketing.rob355186.chatgpt.site), a synthetic demonstration that runs in the browser with no live AI, CRM connection or lead capture. It is separate from this repository, which has no running code. Set the thresholds with the accountable team before looking at results. The baseline is the brokerage's current process, measured first. Four measures:
 
 | Measure | Definition | What it tests |
 |---|---|---|

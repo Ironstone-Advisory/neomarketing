@@ -21,7 +21,7 @@ Two fictional campaigns, the same $1,200 spend. Not a randomised comparison, and
 
 The same example appears on Rob's [concept page](https://neomarketing.rob355186.chatgpt.site). Where the page and this file differ, this file is the reference: Campaign A has 400 clicks and Campaign B has 200, 600 in all.
 
-A buys cheaper attention. B produces more accepted leads and more known outcomes. At this illustrative review date, outcomes are complete for 3 of 5 and 6 of 10 accepted leads. Nothing here shows causation or incrementality.
+A buys cheaper attention. B produces more accepted leads and more known outcomes. This example treats every accepted hand-off as due for review at the illustrative review date, so outcome completeness, as the README defines it, is 3 of 5 for A and 6 of 10 for B: 60% each. Nothing here shows causation or incrementality.
 
 ## Where it stops
 NeoMarketing gives no coverage advice, decides no eligibility, and quotes or binds nothing. The licensed producer owns the sale.
