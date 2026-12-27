@@ -27,4 +27,4 @@ A buys cheaper attention. B produces more accepted leads and more known outcomes
 NeoMarketing gives no coverage advice, decides no eligibility, and quotes or binds nothing. The licensed producer owns the sale.
 
 ## Jurisdictions
-The planned compliance pack (RFC-0004, not yet written) will use US and Canadian patterns, with worked examples for Ontario, Texas, Florida, Illinois and New York. These will be examples of the law, not places Orchard Desk is said to operate.
+The planned compliance pack will use the interface in RFC-0004 (now a draft) and US and Canadian patterns, with worked examples for Ontario, Texas, Florida, Illinois and New York. These will be examples of the law, not places Orchard Desk is said to operate.
