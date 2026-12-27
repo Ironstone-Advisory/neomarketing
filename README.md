@@ -6,6 +6,8 @@ The first pattern here is an accountable marketing loop for AI chatbot ads. Ever
 
 The bet behind this repository: when buyers ask an AI assistant to find and compare products, marketers will need inspectable evidence, clear permissions and a named owner for each next step. NeoMarketing is a design for closing that loop. A human approves a bounded mandate, agents work inside it, consent and source evidence travel with each inquiry, a licensed person takes the hand-off, and the recorded outcome feeds the next plan.
 
+The thinking behind it is in the white paper [Can Only Agents Close the Loop?](docs/papers/can-only-agents-close-the-loop.md) (version 2, December 2026), a revision of the November 1, 2026 paper "Only Agents Can Close the Loop". Version 2 states the thesis as a hypothesis and says how to test it.
+
 It is a sibling of [NeoCRM](https://github.com/Ironstone-Advisory/neocrm). NeoCRM keeps the relationship. NeoMarketing earns the inquiry and is designed to hand it to NeoCRM with its evidence attached. Neither side of that hand-off is built yet. NeoCRM proposes a typed hand-off control and an inbound qualification workflow as definitions, not yet started, and NeoMarketing's side is planned as RFC-0002.
 
 ## Current evidence boundary
@@ -56,6 +58,7 @@ Rob's estimate, not yet tested: a demo of this takes a weekend; running it for o
 | Path | What goes there | Status |
 |---|---|---|
 | [`docs/use-case/`](docs/use-case/orchard-desk.md) | Orchard Desk, the fictional problem | Written |
+| [`docs/papers/`](docs/papers/can-only-agents-close-the-loop.md) | The white paper, version 2 | Written |
 | [`docs/production-gap/`](docs/production-gap/README.md) | What it takes to run this for real | Written, estimates only |
 | [`docs/decisions/`](docs/decisions/) | ADR-NAM-0001 onward | Written |
 | [`docs/compass/`](docs/compass/) | Dated Bullshit Compass gate records | Written |
