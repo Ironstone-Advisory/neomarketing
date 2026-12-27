@@ -6,6 +6,7 @@ Code is MIT licensed; documentation is CC BY 4.0.
 
 ## Start here
 - [README](https://raw.githubusercontent.com/Ironstone-Advisory/neomarketing/main/README.md): what it is, the current evidence boundary, the loop, what would settle the argument
+- [White paper, version 2](https://raw.githubusercontent.com/Ironstone-Advisory/neomarketing/main/docs/papers/can-only-agents-close-the-loop.md): Can Only Agents Close the Loop? The thesis as a testable hypothesis, the governed design, compliance patterns and a predeclared test
 - [Orchard Desk use case](https://raw.githubusercontent.com/Ironstone-Advisory/neomarketing/main/docs/use-case/orchard-desk.md): the fictional problem
 - [Production gap](https://raw.githubusercontent.com/Ironstone-Advisory/neomarketing/main/docs/production-gap/README.md): what is easy, what is hard, and what running it for real would take
 - [Decision records](https://github.com/Ironstone-Advisory/neomarketing/tree/main/docs/decisions): why the repository is shaped as it is
