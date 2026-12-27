@@ -8,7 +8,7 @@ NeoMarketing is a design for running that whole loop, from the campaign plan to 
 ## The claim, stated so it can fail
 Under high volume, ad policies that change often, and regulated hand-offs across several systems, a governed loop of agents and people will produce more producer-accepted leads with complete outcome records, at no more cost or risk, than a capable conventional process of people, rules and spreadsheets.
 
-That is a hypothesis. The November 1, 2026 white paper stated a stronger version, that only agentic systems can run the loop. [Version 2](../../docs/papers/can-only-agents-close-the-loop.md), merged on 2026-12-27, states it as above. The test is in [roadmap.md](../product/roadmap.md#first-experiment). If a capable conventional process matches the governed loop on the measures there, the claim fails.
+That is a hypothesis. The November 1, 2026 white paper stated a stronger version, that only agentic systems can run the loop. [Version 2](../../docs/papers/can-only-agents-close-the-loop.md), merged on 2026-12-27 and corrected as version 2.1, states it as above. The test is in [roadmap.md](../product/roadmap.md#first-experiment). If a capable conventional process matches the governed loop on the measures there, the claim fails.
 
 ## Problems the design targets
 These come from Rob Tyrie's October 31, 2026 notes, restated as the problems the design is meant to solve. They are not offered as measured findings.
