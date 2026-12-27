@@ -12,15 +12,16 @@ It is a sibling of [NeoCRM](https://github.com/Ironstone-Advisory/neocrm). NeoCR
 
 ## Current evidence boundary
 
-This repository holds a concept and the outline of a specification. That's all, for now.
+This repository holds a concept, a draft specification and six draft RFCs. Nothing runs.
 
 - No executable code, fixtures, evaluations or pilot exist yet.
-- The RFCs, adapters and compliance packs named below are planned. Their folders say so.
+- The RFCs are drafts, not accepted. Adapters and compliance packs are planned, and their folders are empty.
+- The [plugin](plugin/README.md) is a draft-only scaffold: skills that draft for people and act on nothing. No skill has been tested.
 - The worked example uses **Orchard Desk**, a fictional insurance brokerage. Every record about it is synthetic.
 - Nothing here gives coverage advice, decides eligibility, quotes or binds insurance. Those stay with licensed professionals and authorised insurers.
 - No customers, partners or shipped features are claimed.
 
-The evidence ladder has seven rungs: concept, specification, synthetic fixture, automated evaluation, live pilot, human evaluation, business outcome. NeoCRM's publication checklist keeps the same seven apart. NeoMarketing stands on the first rung. The second, a written specification, has not started: the loop, the measures and the RFC plan below are an outline of one.
+The evidence ladder has seven rungs: concept, specification, synthetic fixture, automated evaluation, live pilot, human evaluation, business outcome. NeoCRM's publication checklist keeps the same seven apart. NeoMarketing stands on the first rung, with a draft of the second: [`spec/`](spec/README.md) and the RFCs are written but not accepted. Nothing above that rung exists.
 
 ## The loop, as designed
 
@@ -34,7 +35,7 @@ None of this runs yet. As designed:
 
 An append-only evidence ledger would record each step by reference, not by personal data.
 
-MCP is the intended interface between NeoMarketing's agents and the systems around them, such as ad platforms, CRMs and consent records. RFC-0001 will define the adapter contract. Nothing implements it yet.
+MCP is the intended interface between NeoMarketing's agents and the systems around them, such as ad platforms, CRMs and consent records. [RFC-0001](rfcs/RFC-0001-core-objects-ledger-and-adapter-contract.md), in draft, defines the adapter contract. Nothing implements it yet.
 
 ## What would settle the argument
 
@@ -62,9 +63,13 @@ Rob's estimate, not yet tested: a demo of this takes a weekend; running it for o
 | [`docs/production-gap/`](docs/production-gap/README.md) | What it takes to run this for real | Written, estimates only |
 | [`docs/decisions/`](docs/decisions/) | ADR-NAM-0001 onward | Written |
 | [`docs/compass/`](docs/compass/) | Dated Bullshit Compass gate records | Written |
-| [`rfcs/`](rfcs/README.md) | RFC-0001 to RFC-0005 | Planned, none written |
+| [`rfcs/`](rfcs/README.md) | RFC-0001 to RFC-0006 | Drafts, version 0.1 |
 | [`adapters/`](adapters/README.md) | A mock reference adapter first, then platform stubs from public documentation only | Planned, empty |
 | [`packs/`](packs/README.md) | Compliance pack interface, US and Canadian patterns, worked examples | Planned, empty |
+| [`spec/`](spec/README.md) | The canonical definition: vision, product, architecture, objects, safety | Draft, version 0.1 |
+| [`components/`](components/README.md) | Connected but distinct parts, starting with Marketing Mapper | Concept |
+| [`plugin/`](plugin/README.md) | The specification as draft-only skills for an AI assistant | Scaffold, untested |
+| [`docs/history/`](docs/history/README.md) | Dated timeline, origin and source register | Written |
 
 ## Publication rule
 

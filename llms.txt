@@ -12,6 +12,11 @@ Code is MIT licensed; documentation is CC BY 4.0.
 - [Decision records](https://github.com/Ironstone-Advisory/neomarketing/tree/main/docs/decisions): why the repository is shaped as it is
 - [Compass gate records](https://github.com/Ironstone-Advisory/neomarketing/tree/main/docs/compass): dated reviews before anything is added
 - [Provenance](https://raw.githubusercontent.com/Ironstone-Advisory/neomarketing/main/PROVENANCE.md): who made what, and where AI helped
+- [Specification](https://github.com/Ironstone-Advisory/neomarketing/tree/main/spec): the canonical definition, draft 0.1: thesis, principles, the 11-stage loop, agents and authority, ledger, adapters, privacy, objects, safety requirements
+- [RFCs](https://raw.githubusercontent.com/Ironstone-Advisory/neomarketing/main/rfcs/README.md): RFC-0001 to RFC-0006, drafts: objects and ledger, hand-off with NeoCRM, grants and gateway, compliance packs, privacy vault, plugin packaging
+- [Marketing Mapper](https://raw.githubusercontent.com/Ironstone-Advisory/neomarketing/main/components/marketing-mapper/README.md): a connected component that applies the Ironstone Market Map Method and feeds the loop's Plan stage
+- [Plugin](https://raw.githubusercontent.com/Ironstone-Advisory/neomarketing/main/plugin/neomarketing/README.md): eight draft-only skills that package the specification for an AI assistant; untested
+- [History](https://raw.githubusercontent.com/Ironstone-Advisory/neomarketing/main/docs/history/timeline.md): dated timeline from 2026-09-24, with sources
 
 ## Related
 - [NeoCRM](https://github.com/Ironstone-Advisory/neocrm): the sibling relationship-management experiment that NeoMarketing is designed to hand qualified inquiries to; NeoCRM proposes its side as a definition not yet started, this side is planned as RFC-0002, and neither is built
